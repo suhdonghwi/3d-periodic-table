@@ -21,6 +21,8 @@
     "category": "alkali metal",
     "density": 0.534,
     "summary": "Lithium is a chemical element with the symbol Li and atomic number 3. It is a soft, silver-white metal belonging to the alkali metal group of chemical elements. Under standard conditions it is the lightest metal and the least dense solid element.",
+    "boilingPoint": 1615.15,
+    "meltingPoint": 453.65,
     "shells": [2, 1]
   },
   {
@@ -74,6 +76,7 @@
     "category": "noble gas",
     "density": 0.9002,
     "summary": "Neon is a chemical element with symbol Ne and atomic number 10. It is in group 18 (noble gases) of the periodic table. Neon is a colorless, odorless, inert monatomic gas under standard conditions, with about two-thirds the density of air.",
+    "meltingPoint": 24.56,
     "shells": [2, 8]
   },
   {
